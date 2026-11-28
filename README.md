@@ -5,7 +5,7 @@ Senior Software Quality Engineer | Test Automation | Applied Artificial Intellig
 </h3>
 
 <h3 align="center">
-With over 15 years of experience in Software Quality Engineering, including 14 years in the banking and financial sector. I hold a degree in Information Technology Management, a postgraduate specialization in Software Test Automation, and a postgraduate degree in Applied Artificial Intelligence. I also hold 6 international certifications from the International Software Testing Qualifications Board (ISTQB).
+With over 15 years of experience in Software Quality Engineering, including 14 years in the banking and financial sector. I hold a degree in Information Technology Management, a postgraduate specialization in Software Test Automation, and a postgraduate degree in Applied Artificial Intelligence. I also hold 5 international certifications from the International Software Testing Qualifications Board (ISTQB).
 </h3>
 
 <p align="left">
@@ -15,7 +15,7 @@ With over 15 years of experience in Software Quality Engineering, including 14 y
 - 🔭 I'm currently working at **Itaú Unibanco**
 - 🎓 Postgraduate degree in **Applied Artificial Intelligence**
 - 🎓 Postgraduate specialization in **Software Test Automation**
-- 🏆 **ISTQB Certified Tester – CTFL, CTFL-AT, CTAL-TA, CTAL-TM, CTAL-TTA and CTAL-FULL**
+- 🏆 **ISTQB Certified Tester – CTFL, CTFL-AT, CTAL-TA, CTAL-TM, CTAL-TTA(CTAL-FULL)**
 - 🤖 Exploring the intersection of **Software Quality, Test Automation, AI and Software Engineering**
 - 👨‍💻 All of my projects are available at [GitHub](https://github.com/Abnernnetto)
 - 📫 How to reach me: **[LinkedIn](https://www.linkedin.com/in/abnernunesnetto)**
